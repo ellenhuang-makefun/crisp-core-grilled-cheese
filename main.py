@@ -1,7 +1,9 @@
 """Grilled cheese: dry-toast the inner faces first for a crisp core.
 
-Prints the entry and writes it to entry.txt in the output directory
-named by MAKEFUN_OUTPUT_DIR, falling back to /output.
+Prints the one-line recipe and writes it to entry.txt in the output
+directory named by MAKEFUN_OUTPUT_DIR, falling back to /output.
+The crisp core is the trick: the inner faces toast before the cheese
+goes on, so the middle stays crisp instead of steaming soft.
 """
 
 import os
@@ -37,6 +39,7 @@ def main():
     assert 1 <= len(ENTRY) <= 200
     assert ENTRY.endswith(".") and "\n" not in ENTRY
     assert ENTRY.count(".") == 1  # one sentence, as the brief asks
+    assert len(ENTRY) == 197
     print(ENTRY)
 
 
